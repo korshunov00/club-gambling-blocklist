@@ -1,7 +1,7 @@
 # Club gambling blocklist - selected brands only
 # Scope: 817db9df104ef34c
 # Checked-UTC: 2026-12-04
-# Domains: 32526
+# Domains: 32596
 # Source: HaGeZi https://github.com/hagezi/dns-blocklists (filtered and extended)
 # License: GPL-3.0-only; full license text follows the domains
 001win-001win-app.com
@@ -5826,6 +5826,7 @@
 1winbets.ug
 1winbetsquare.com
 1winbetstation.com
+1winbgcasino.com
 1winbk-official-site-13.top
 1winbk-official-site.top
 1winbk-official.ru
@@ -6110,6 +6111,7 @@
 1wincasinoind.com
 1wincasinoindia.com
 1wincasinoindonesia.com
+1wincasinoitalia.com
 1wincasinojunction.com
 1wincasinokeystone.icu
 1wincasinokorea.com
@@ -7739,6 +7741,7 @@ dragonmoneyepy.casino
 dragonmoneyewt.casino
 dragonmoneyfzz.casino
 dragonmoneygames.casino
+dragonmoneygea.casino
 dragonmoneygfo.casino
 dragonmoneygmj.casino
 dragonmoneygps.casino
@@ -7772,14 +7775,18 @@ dragonmoneykzz.casino
 dragonmoneyl75.casino
 dragonmoneyl9n.casino
 dragonmoneyleb.casino
+dragonmoneylud.casino
+dragonmoneylxr.casino
 dragonmoneym.casino
 dragonmoneymqe.casino
 dragonmoneymtw.casino
+dragonmoneymzu.casino
 dragonmoneyn.casino
 dragonmoneyn6z.casino
 dragonmoneyof.casino
 dragonmoneyofficialcasinosite.ru
 dragonmoneyopu.casino
+dragonmoneyovf.casino
 dragonmoneyoxp.casino
 dragonmoneypg1.casino
 dragonmoneypld.casino
@@ -7836,8 +7843,10 @@ dragonmoneyy93t.casino
 dragonmoneyy94x.casino
 dragonmoneyy96r.casino
 dragonmoneyy99u.casino
+dragonmoneyyel.casino
 dragonmoneyyi.casino
 dragonmoneyyje.casino
+dragonmoneyymi.casino
 dragonmoneyyok.casino
 dragonmoneyyom.casino
 dragonmoneyyro.casino
@@ -8117,6 +8126,7 @@ drgnmn269.casino
 drgnmn279.casino
 drgnmn283.casino
 drgnmn294.casino
+drgnmn308.casino
 drgnmn317.casino
 drgnmn327.casino
 drgnmn328.casino
@@ -9044,6 +9054,7 @@ jetton-casino888.top
 jetton-casino903.cfd
 jetton-casinochampion.makeup
 jetton-casinochampion.mom
+jetton-casinoempire.online
 jetton-casinoempire.skin
 jetton-casinos.com
 jetton-casinos.lol
@@ -11234,6 +11245,7 @@ pinco-casino158.com
 pinco-casino159.cfd
 pinco-casino159.com
 pinco-casino160.com
+pinco-casino161.com
 pinco-casino1611sa.fun
 pinco-casino18.fun
 pinco-casino2.info
@@ -12109,12 +12121,15 @@ pincocng.casino
 pincocv9.casino
 pincodnm.casino
 pincodok.casino
+pincoeja.casino
 pincoens.casino
+pincofil.casino
 pincofkb.casino
 pincogba.casino
 pincogdx.casino
 pincoges.casino
 pincogo.casino
+pincogtx.casino
 pincogum.casino
 pincogvt.casino
 pincogwk.casino
@@ -12143,11 +12158,15 @@ pincokz.win
 pincokzcasino.net
 pincoluf.casino
 pincom5i.casino
+pincomeg.casino
 pincomgc.casino
+pincomvc.casino
 pincomvx.casino
 pincon0e.casino
 pinconaw.casino
 pinconbw.casino
+pinconrf.casino
+pinconsd.casino
 pinconvq.casino
 pinconxi.casino
 pincoo-casino.cfd
@@ -12165,6 +12184,7 @@ pincoonlinegv.casino
 pincoonlinehp.casino
 pincooo-casino.lol
 pincoord.casino
+pincoosu.casino
 pincopinupcasino-play.online
 pincopinupcasinoru.online
 pincoplay78.casino
@@ -12181,6 +12201,7 @@ pincopyr.casino
 pincoqjd.casino
 pincoqlp.casino
 pincoqlv.casino
+pincoqtv.casino
 pincor4i.casino
 pincorc1.casino
 pincormx.casino
@@ -12221,6 +12242,7 @@ pincotr.win
 pincotvk.casino
 pincouhp.casino
 pincouj8.casino
+pincousd.casino
 pincouz-bet.com
 pincouz-bet.net
 pincouz-casino.net
@@ -12250,6 +12272,8 @@ pincowincasinos.com
 pincowow-casino.ru
 pincowowcasino-c7gg4z7.top
 pincowowcasino.ru
+pincowsp.casino
+pincoxcj.casino
 pincoxkr.casino
 pincozerkalo.casino
 pincozerkalozg.casino
@@ -12363,6 +12387,7 @@ pinko422.casino
 pinko423.casino
 pinko424.casino
 pinko425.casino
+pinko426.casino
 pinko439.casino
 pinko456.casino
 pinko605.casino
@@ -13139,6 +13164,7 @@ stake324.casino
 stake325.casino
 stake333.casino
 stake352.casino
+stake3553.casino
 stake357.fun
 stake358.com
 stake36.casino
@@ -14820,6 +14846,7 @@ vavadaey.com
 vavadaf58.casino
 vavadafb45.com
 vavadafc98.com
+vavadafeh.casino
 vavadagh.com
 vavadahbdgr.com
 vavadahbp.casino
@@ -14830,6 +14857,7 @@ vavadahrv.com
 vavadaigg.casino
 vavadaigratqd.casino
 vavadaip9.com
+vavadaitz.casino
 vavadajlt.casino
 vavadak-casinos33.xyz
 vavadakec.casino
@@ -14934,21 +14962,25 @@ vavadat29y0j.com
 vavadatm.com
 vavadaton.com
 vavadatopcasino.com
+vavadatqt.casino
 vavadatrp.com
 vavadauacasino.com
 vavadauoa.casino
 vavadaute.casino
 vavadauz-casino.org
 vavadauzcasino.com
+vavadauzz.casino
 vavadavad2.com
 vavadavbbt5.com
 vavadavcbg.com
 vavadavcd3.com
+vavadavhodgd.casino
 vavadavhodrt.casino
 vavadavinqx.casino
 vavadavipcasino.com
 vavadavknb.com
 vavadavs.com
+vavadavyd.casino
 vavadaw4g6.casino
 vavadawgf.casino
 vavadawin-casino.cc
@@ -14965,7 +14997,9 @@ vavadaxia.casino
 vavadaxkb.casino
 vavadayan.com
 vavadayht5.com
+vavadaynx.casino
 vavadayr139u.com
+vavadaytf.casino
 vavadayto.com
 vavadazo.top
 ve-1win-bet.com
@@ -15395,6 +15429,7 @@ vodka-casino.club
 vodka-casino.info
 vodka-casino.ink
 vodka-casino.kim
+vodka-casino.net
 vodka-casino.pro
 vodka-casino.skin
 vodka-casino.surf
@@ -22105,6 +22140,7 @@ www.1winbets.lat
 www.1winbets.ug
 www.1winbetsquare.com
 www.1winbetstation.com
+www.1winbgcasino.com
 www.1winbk-official-site-13.top
 www.1winbk-official-site.top
 www.1winbk-official.ru
@@ -22389,6 +22425,7 @@ www.1wincasinoid.com
 www.1wincasinoind.com
 www.1wincasinoindia.com
 www.1wincasinoindonesia.com
+www.1wincasinoitalia.com
 www.1wincasinojunction.com
 www.1wincasinokeystone.icu
 www.1wincasinokorea.com
@@ -23972,6 +24009,7 @@ www.dragonmoneyepy.casino
 www.dragonmoneyewt.casino
 www.dragonmoneyfzz.casino
 www.dragonmoneygames.casino
+www.dragonmoneygea.casino
 www.dragonmoneygfo.casino
 www.dragonmoneygmj.casino
 www.dragonmoneygps.casino
@@ -24005,14 +24043,18 @@ www.dragonmoneykzz.casino
 www.dragonmoneyl75.casino
 www.dragonmoneyl9n.casino
 www.dragonmoneyleb.casino
+www.dragonmoneylud.casino
+www.dragonmoneylxr.casino
 www.dragonmoneym.casino
 www.dragonmoneymqe.casino
 www.dragonmoneymtw.casino
+www.dragonmoneymzu.casino
 www.dragonmoneyn.casino
 www.dragonmoneyn6z.casino
 www.dragonmoneyof.casino
 www.dragonmoneyofficialcasinosite.ru
 www.dragonmoneyopu.casino
+www.dragonmoneyovf.casino
 www.dragonmoneyoxp.casino
 www.dragonmoneypg1.casino
 www.dragonmoneypld.casino
@@ -24069,8 +24111,10 @@ www.dragonmoneyy93t.casino
 www.dragonmoneyy94x.casino
 www.dragonmoneyy96r.casino
 www.dragonmoneyy99u.casino
+www.dragonmoneyyel.casino
 www.dragonmoneyyi.casino
 www.dragonmoneyyje.casino
+www.dragonmoneyymi.casino
 www.dragonmoneyyok.casino
 www.dragonmoneyyom.casino
 www.dragonmoneyyro.casino
@@ -24350,6 +24394,7 @@ www.drgnmn269.casino
 www.drgnmn279.casino
 www.drgnmn283.casino
 www.drgnmn294.casino
+www.drgnmn308.casino
 www.drgnmn317.casino
 www.drgnmn327.casino
 www.drgnmn328.casino
@@ -25276,6 +25321,7 @@ www.jetton-casino888.top
 www.jetton-casino903.cfd
 www.jetton-casinochampion.makeup
 www.jetton-casinochampion.mom
+www.jetton-casinoempire.online
 www.jetton-casinoempire.skin
 www.jetton-casinos.com
 www.jetton-casinos.lol
@@ -27459,6 +27505,7 @@ www.pinco-casino158.com
 www.pinco-casino159.cfd
 www.pinco-casino159.com
 www.pinco-casino160.com
+www.pinco-casino161.com
 www.pinco-casino1611sa.fun
 www.pinco-casino18.fun
 www.pinco-casino2.info
@@ -28334,12 +28381,15 @@ www.pincocng.casino
 www.pincocv9.casino
 www.pincodnm.casino
 www.pincodok.casino
+www.pincoeja.casino
 www.pincoens.casino
+www.pincofil.casino
 www.pincofkb.casino
 www.pincogba.casino
 www.pincogdx.casino
 www.pincoges.casino
 www.pincogo.casino
+www.pincogtx.casino
 www.pincogum.casino
 www.pincogvt.casino
 www.pincogwk.casino
@@ -28368,11 +28418,15 @@ www.pincokz.win
 www.pincokzcasino.net
 www.pincoluf.casino
 www.pincom5i.casino
+www.pincomeg.casino
 www.pincomgc.casino
+www.pincomvc.casino
 www.pincomvx.casino
 www.pincon0e.casino
 www.pinconaw.casino
 www.pinconbw.casino
+www.pinconrf.casino
+www.pinconsd.casino
 www.pinconvq.casino
 www.pinconxi.casino
 www.pincoo-casino.cfd
@@ -28390,6 +28444,7 @@ www.pincoonlinegv.casino
 www.pincoonlinehp.casino
 www.pincooo-casino.lol
 www.pincoord.casino
+www.pincoosu.casino
 www.pincopinupcasino-play.online
 www.pincopinupcasinoru.online
 www.pincoplay78.casino
@@ -28406,6 +28461,7 @@ www.pincopyr.casino
 www.pincoqjd.casino
 www.pincoqlp.casino
 www.pincoqlv.casino
+www.pincoqtv.casino
 www.pincor4i.casino
 www.pincorc1.casino
 www.pincormx.casino
@@ -28446,6 +28502,7 @@ www.pincotr.win
 www.pincotvk.casino
 www.pincouhp.casino
 www.pincouj8.casino
+www.pincousd.casino
 www.pincouz-bet.com
 www.pincouz-bet.net
 www.pincouz-casino.net
@@ -28475,6 +28532,8 @@ www.pincowincasinos.com
 www.pincowow-casino.ru
 www.pincowowcasino-c7gg4z7.top
 www.pincowowcasino.ru
+www.pincowsp.casino
+www.pincoxcj.casino
 www.pincoxkr.casino
 www.pincozerkalo.casino
 www.pincozerkalozg.casino
@@ -28588,6 +28647,7 @@ www.pinko422.casino
 www.pinko423.casino
 www.pinko424.casino
 www.pinko425.casino
+www.pinko426.casino
 www.pinko439.casino
 www.pinko456.casino
 www.pinko605.casino
@@ -29359,6 +29419,7 @@ www.stake324.casino
 www.stake325.casino
 www.stake333.casino
 www.stake352.casino
+www.stake3553.casino
 www.stake357.fun
 www.stake358.com
 www.stake36.casino
@@ -31038,6 +31099,7 @@ www.vavadaey.com
 www.vavadaf58.casino
 www.vavadafb45.com
 www.vavadafc98.com
+www.vavadafeh.casino
 www.vavadagh.com
 www.vavadahbdgr.com
 www.vavadahbp.casino
@@ -31048,6 +31110,7 @@ www.vavadahrv.com
 www.vavadaigg.casino
 www.vavadaigratqd.casino
 www.vavadaip9.com
+www.vavadaitz.casino
 www.vavadajlt.casino
 www.vavadak-casinos33.xyz
 www.vavadakec.casino
@@ -31152,21 +31215,25 @@ www.vavadat29y0j.com
 www.vavadatm.com
 www.vavadaton.com
 www.vavadatopcasino.com
+www.vavadatqt.casino
 www.vavadatrp.com
 www.vavadauacasino.com
 www.vavadauoa.casino
 www.vavadaute.casino
 www.vavadauz-casino.org
 www.vavadauzcasino.com
+www.vavadauzz.casino
 www.vavadavad2.com
 www.vavadavbbt5.com
 www.vavadavcbg.com
 www.vavadavcd3.com
+www.vavadavhodgd.casino
 www.vavadavhodrt.casino
 www.vavadavinqx.casino
 www.vavadavipcasino.com
 www.vavadavknb.com
 www.vavadavs.com
+www.vavadavyd.casino
 www.vavadaw4g6.casino
 www.vavadawgf.casino
 www.vavadawin-casino.cc
@@ -31183,7 +31250,9 @@ www.vavadaxia.casino
 www.vavadaxkb.casino
 www.vavadayan.com
 www.vavadayht5.com
+www.vavadaynx.casino
 www.vavadayr139u.com
+www.vavadaytf.casino
 www.vavadayto.com
 www.vavadazo.top
 www.ve-1win-bet.com
@@ -31613,6 +31682,7 @@ www.vodka-casino.club
 www.vodka-casino.info
 www.vodka-casino.ink
 www.vodka-casino.kim
+www.vodka-casino.net
 www.vodka-casino.pro
 www.vodka-casino.skin
 www.vodka-casino.surf
