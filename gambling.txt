@@ -1,7 +1,7 @@
 # Club gambling blocklist - selected brands only
 # Scope: 817db9df104ef34c
 # Checked-UTC: 2026-12-06
-# Domains: 33618
+# Domains: 33632
 # Source: HaGeZi https://github.com/hagezi/dns-blocklists (filtered and extended)
 # License: GPL-3.0-only; full license text follows the domains
 001win-001win-app.com
@@ -9412,9 +9412,11 @@ jettonbkv.casino
 jettoncacasino.ca
 jettoncasin.casino
 jettoncasino-brasil.lat
+jettoncasino-brasil.lol
 jettoncasino-brasil.tech
 jettoncasino-brasil.xyz
 jettoncasino-brazil.lat
+jettoncasino-brazil.lol
 jettoncasino-brazil.tech
 jettoncasino-brazil.xyz
 jettoncasino-game.top
@@ -11547,6 +11549,7 @@ pinco-casino159.com
 pinco-casino160.com
 pinco-casino161.com
 pinco-casino1611sa.fun
+pinco-casino162.com
 pinco-casino176.fun
 pinco-casino18.fun
 pinco-casino2.info
@@ -11908,6 +11911,7 @@ pinco-megawin.com
 pinco-new.casino
 pinco-official-casino-uz.com
 pinco-official-casino.online
+pinco-official-casino19345.ru
 pinco-officialcasino.world
 pinco-officialcasinos.kz
 pinco-officials.casino
@@ -13381,6 +13385,7 @@ stake1201.com
 stake1221.com
 stake124.fun
 stake126.com
+stake129.casino
 stake1302.com
 stake1303.com
 stake1304.com
@@ -16023,6 +16028,7 @@ vodka-casino458.cyou
 vodka-casino483.ru
 vodka-casino4g.buzz
 vodka-casino512.fun
+vodka-casino53.com
 vodka-casino54.com
 vodka-casino560.cfd
 vodka-casino57.com
@@ -16451,6 +16457,7 @@ vodkacasino27.com
 vodkacasino27.fun
 vodkacasino27.ru
 vodkacasino27.team
+vodkacasino28.com
 vodkacasino294.buzz
 vodkacasino2c5.click
 vodkacasino2eg.click
@@ -26189,9 +26196,11 @@ www.jettonbkv.casino
 www.jettoncacasino.ca
 www.jettoncasin.casino
 www.jettoncasino-brasil.lat
+www.jettoncasino-brasil.lol
 www.jettoncasino-brasil.tech
 www.jettoncasino-brasil.xyz
 www.jettoncasino-brazil.lat
+www.jettoncasino-brazil.lol
 www.jettoncasino-brazil.tech
 www.jettoncasino-brazil.xyz
 www.jettoncasino-game.top
@@ -28317,6 +28326,7 @@ www.pinco-casino159.com
 www.pinco-casino160.com
 www.pinco-casino161.com
 www.pinco-casino1611sa.fun
+www.pinco-casino162.com
 www.pinco-casino176.fun
 www.pinco-casino18.fun
 www.pinco-casino2.info
@@ -28678,6 +28688,7 @@ www.pinco-megawin.com
 www.pinco-new.casino
 www.pinco-official-casino-uz.com
 www.pinco-official-casino.online
+www.pinco-official-casino19345.ru
 www.pinco-officialcasino.world
 www.pinco-officialcasinos.kz
 www.pinco-officials.casino
@@ -30146,6 +30157,7 @@ www.stake1201.com
 www.stake1221.com
 www.stake124.fun
 www.stake126.com
+www.stake129.casino
 www.stake1302.com
 www.stake1303.com
 www.stake1304.com
@@ -32786,6 +32798,7 @@ www.vodka-casino458.cyou
 www.vodka-casino483.ru
 www.vodka-casino4g.buzz
 www.vodka-casino512.fun
+www.vodka-casino53.com
 www.vodka-casino54.com
 www.vodka-casino560.cfd
 www.vodka-casino57.com
@@ -33214,6 +33227,7 @@ www.vodkacasino27.com
 www.vodkacasino27.fun
 www.vodkacasino27.ru
 www.vodkacasino27.team
+www.vodkacasino28.com
 www.vodkacasino294.buzz
 www.vodkacasino2c5.click
 www.vodkacasino2eg.click
