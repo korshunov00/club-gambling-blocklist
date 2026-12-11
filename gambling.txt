@@ -1,7 +1,7 @@
 # Club gambling blocklist - selected brands only
 # Scope: 817db9df104ef34c
-# Checked-UTC: 2026-12-10
-# Domains: 35314
+# Checked-UTC: 2026-12-11
+# Domains: 35346
 # Source: HaGeZi https://github.com/hagezi/dns-blocklists (filtered and extended)
 # License: GPL-3.0-only; full license text follows the domains
 001win-001win-app.com
@@ -1104,6 +1104,7 @@
 1win-bam9.cfd
 1win-bangla-play.ink
 1win-bangladesh-app.net
+1win-bangladesh-casino.com
 1win-bangladesh-games.click
 1win-bangladesh-official.com
 1win-bangladesh-vip.top
@@ -1960,6 +1961,8 @@
 1win-casino35.buzz
 1win-casino35.cfd
 1win-casino36.buzz
+1win-casino365-id.com
+1win-casino365-my.com
 1win-casino37.buzz
 1win-casino38.buzz
 1win-casino38.online
@@ -5437,6 +5440,7 @@
 1win-win1.live
 1win-win1.site
 1win-win12.top
+1win-win8.top
 1win-winer14.xyz
 1win-winer21.top
 1win-winpromo14778.top
@@ -7030,6 +7034,7 @@ caser.one
 casin0vodka.casino
 casin1win-ca.com
 casino-1-win.com
+casino-1-win.website
 casino-1win-amp.ru
 casino-1win-app-argentina.com
 casino-1win-app.com
@@ -7276,6 +7281,7 @@ casino11winner.com
 casino132-pinco.sbs
 casino1vavada1.top
 casino1win-argentina-online.com
+casino1win-bd.com
 casino1win-official.buzz
 casino1win-officialsite-06ig.buzz
 casino1win-officialsite-37ck.xyz
@@ -9383,6 +9389,7 @@ gamacasino279.com
 gamacasino287.com
 gamacasino288.com
 gamacasino30.com
+gamacasino301.com
 gamacasino304.buzz
 gamacasino313.com
 gamacasino314.com
@@ -9420,6 +9427,7 @@ gamacasino595.buzz
 gamacasino596.buzz
 gamacasino597.buzz
 gamacasino598.buzz
+gamacasino598.com
 gamacasino608.com
 gamacasino631.com
 gamacasino643.buzz
@@ -9449,6 +9457,7 @@ gamacasino933.com
 gamacasino939.com
 gamacasino949.com
 gamacasino9542.xyz
+gamacasino967.com
 gamacasino969.com
 gamacasino974.com
 gamacasino997.com
@@ -11880,6 +11889,7 @@ pinco-casino.live
 pinco-casino.mobi
 pinco-casino.one
 pinco-casino.pink
+pinco-casino.rest
 pinco-casino.shop
 pinco-casino.space
 pinco-casino.tech
@@ -12762,6 +12772,7 @@ pincocasino051.buzz
 pincocasino063.buzz
 pincocasino073.com
 pincocasino09.ru
+pincocasino092.com
 pincocasino100.buzz
 pincocasino101.click
 pincocasino112.xyz
@@ -12804,6 +12815,7 @@ pincocasino2611.team
 pincocasino269.com
 pincocasino271.com
 pincocasino2711.top
+pincocasino276.com
 pincocasino29.top
 pincocasino291.com
 pincocasino295.com
@@ -13210,6 +13222,7 @@ pincovxk.casino
 pincovye.casino
 pincovza.casino
 pincowin-az.com
+pincowin.casino
 pincowincasino-6ma.top
 pincowincasino.com
 pincowincasino.fun
@@ -15831,6 +15844,7 @@ vavadacasino12.top
 vavadacasino133.fun
 vavadacasino14392.buzz
 vavadacasino15.ru
+vavadacasino158.com
 vavadacasino166.com
 vavadacasino176.com
 vavadacasino178.lol
@@ -17387,6 +17401,7 @@ vodkacasino85g.top
 vodkacasino86.net
 vodkacasino861.sbs
 vodkacasino863.lol
+vodkacasino869.com
 vodkacasino86v.com
 vodkacasino874.online
 vodkacasino878.com
@@ -17645,6 +17660,7 @@ we1win8.com
 we1win88.com
 we1winau.casino
 we1wincasino-au.com
+we1wincasino.com
 we1wincasino.info
 we1wincasino.net
 we1wincasinomy.com
@@ -18776,6 +18792,7 @@ www.1win-baj32.cam
 www.1win-bam9.cfd
 www.1win-bangla-play.ink
 www.1win-bangladesh-app.net
+www.1win-bangladesh-casino.com
 www.1win-bangladesh-games.click
 www.1win-bangladesh-official.com
 www.1win-bangladesh-vip.top
@@ -19632,6 +19649,8 @@ www.1win-casino345.buzz
 www.1win-casino35.buzz
 www.1win-casino35.cfd
 www.1win-casino36.buzz
+www.1win-casino365-id.com
+www.1win-casino365-my.com
 www.1win-casino37.buzz
 www.1win-casino38.buzz
 www.1win-casino38.online
@@ -23109,6 +23128,7 @@ www.1win-win.xyz
 www.1win-win1.live
 www.1win-win1.site
 www.1win-win12.top
+www.1win-win8.top
 www.1win-winer14.xyz
 www.1win-winer21.top
 www.1win-winpromo14778.top
@@ -24699,6 +24719,7 @@ www.caser.one
 www.casin0vodka.casino
 www.casin1win-ca.com
 www.casino-1-win.com
+www.casino-1-win.website
 www.casino-1win-amp.ru
 www.casino-1win-app-argentina.com
 www.casino-1win-app.com
@@ -24945,6 +24966,7 @@ www.casino11winner.com
 www.casino132-pinco.sbs
 www.casino1vavada1.top
 www.casino1win-argentina-online.com
+www.casino1win-bd.com
 www.casino1win-official.buzz
 www.casino1win-officialsite-06ig.buzz
 www.casino1win-officialsite-37ck.xyz
@@ -27008,6 +27030,7 @@ www.gamacasino279.com
 www.gamacasino287.com
 www.gamacasino288.com
 www.gamacasino30.com
+www.gamacasino301.com
 www.gamacasino304.buzz
 www.gamacasino313.com
 www.gamacasino314.com
@@ -27045,6 +27068,7 @@ www.gamacasino595.buzz
 www.gamacasino596.buzz
 www.gamacasino597.buzz
 www.gamacasino598.buzz
+www.gamacasino598.com
 www.gamacasino608.com
 www.gamacasino631.com
 www.gamacasino643.buzz
@@ -27074,6 +27098,7 @@ www.gamacasino933.com
 www.gamacasino939.com
 www.gamacasino949.com
 www.gamacasino9542.xyz
+www.gamacasino967.com
 www.gamacasino969.com
 www.gamacasino974.com
 www.gamacasino997.com
@@ -29498,6 +29523,7 @@ www.pinco-casino.live
 www.pinco-casino.mobi
 www.pinco-casino.one
 www.pinco-casino.pink
+www.pinco-casino.rest
 www.pinco-casino.shop
 www.pinco-casino.space
 www.pinco-casino.tech
@@ -30380,6 +30406,7 @@ www.pincocasino051.buzz
 www.pincocasino063.buzz
 www.pincocasino073.com
 www.pincocasino09.ru
+www.pincocasino092.com
 www.pincocasino100.buzz
 www.pincocasino101.click
 www.pincocasino112.xyz
@@ -30422,6 +30449,7 @@ www.pincocasino2611.team
 www.pincocasino269.com
 www.pincocasino271.com
 www.pincocasino2711.top
+www.pincocasino276.com
 www.pincocasino29.top
 www.pincocasino291.com
 www.pincocasino295.com
@@ -30828,6 +30856,7 @@ www.pincovxk.casino
 www.pincovye.casino
 www.pincovza.casino
 www.pincowin-az.com
+www.pincowin.casino
 www.pincowincasino-6ma.top
 www.pincowincasino.com
 www.pincowincasino.fun
@@ -33442,6 +33471,7 @@ www.vavadacasino12.top
 www.vavadacasino133.fun
 www.vavadacasino14392.buzz
 www.vavadacasino15.ru
+www.vavadacasino158.com
 www.vavadacasino166.com
 www.vavadacasino176.com
 www.vavadacasino178.lol
@@ -34998,6 +35028,7 @@ www.vodkacasino85g.top
 www.vodkacasino86.net
 www.vodkacasino861.sbs
 www.vodkacasino863.lol
+www.vodkacasino869.com
 www.vodkacasino86v.com
 www.vodkacasino874.online
 www.vodkacasino878.com
@@ -35256,6 +35287,7 @@ www.we1win8.com
 www.we1win88.com
 www.we1winau.casino
 www.we1wincasino-au.com
+www.we1wincasino.com
 www.we1wincasino.info
 www.we1wincasino.net
 www.we1wincasinomy.com
