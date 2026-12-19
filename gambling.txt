@@ -1,7 +1,7 @@
 # Club gambling blocklist - selected brands only
 # Scope: 817db9df104ef34c
 # Checked-UTC: 2026-12-19
-# Domains: 40096
+# Domains: 40124
 # Source: HaGeZi https://github.com/hagezi/dns-blocklists (filtered and extended)
 # License: GPL-3.0-only; full license text follows the domains
 001-win.casino
@@ -2974,6 +2974,7 @@
 1win-gen89.sbs
 1win-gep.top
 1win-gep14.cfd
+1win-gepd.top
 1win-ges2.buzz
 1win-gfcr99.best
 1win-gfh.top
@@ -13661,6 +13662,7 @@ pincocasino028.buzz
 pincocasino028.com
 pincocasino029.com
 pincocasino03.top
+pincocasino031.com
 pincocasino0310.top
 pincocasino0312.top
 pincocasino034.com
@@ -13673,6 +13675,7 @@ pincocasino0412.top
 pincocasino042.com
 pincocasino043.buzz
 pincocasino043.com
+pincocasino045.com
 pincocasino046.com
 pincocasino051.buzz
 pincocasino055.com
@@ -13805,10 +13808,12 @@ pincocasino168.fun
 pincocasino169.com
 pincocasino169.fun
 pincocasino170.fun
+pincocasino171.com
 pincocasino171.fun
 pincocasino172.fun
 pincocasino173.fun
 pincocasino174.fun
+pincocasino175.com
 pincocasino175.fun
 pincocasino176.fun
 pincocasino177.fun
@@ -13918,6 +13923,7 @@ pincocasino240.com
 pincocasino240.fun
 pincocasino240.lol
 pincocasino241.fun
+pincocasino242.com
 pincocasino242.fun
 pincocasino243.fun
 pincocasino244.fun
@@ -14281,6 +14287,7 @@ pincocasino577.buzz
 pincocasino577.com
 pincocasino578.buzz
 pincocasino579.buzz
+pincocasino58.com
 pincocasino580.buzz
 pincocasino582.buzz
 pincocasino582.com
@@ -14553,6 +14560,7 @@ pincocasino913.com
 pincocasino914.com
 pincocasino922.com
 pincocasino924.com
+pincocasino925.com
 pincocasino926.top
 pincocasino927.com
 pincocasino929.com
@@ -17818,6 +17826,7 @@ vavadacasino244.com
 vavadacasino245.com
 vavadacasino250.com
 vavadacasino252.com
+vavadacasino255.com
 vavadacasino258.com
 vavadacasino259.com
 vavadacasino260.com
@@ -17842,6 +17851,7 @@ vavadacasino318.com
 vavadacasino319.com
 vavadacasino32.team
 vavadacasino320.com
+vavadacasino321.com
 vavadacasino323.com
 vavadacasino324.com
 vavadacasino33.com
@@ -18024,6 +18034,7 @@ vavadacasino696.top
 vavadacasino697.com
 vavadacasino6ie.click
 vavadacasino706.com
+vavadacasino707.com
 vavadacasino708.com
 vavadacasino709.com
 vavadacasino710.com
@@ -18114,6 +18125,7 @@ vavadacasino880.com
 vavadacasino882.com
 vavadacasino883.com
 vavadacasino884.buzz
+vavadacasino884.com
 vavadacasino892.com
 vavadacasino893.com
 vavadacasino895.com
@@ -19637,6 +19649,7 @@ vodkacasino4yy.buzz
 vodkacasino5.casino
 vodkacasino5.com
 vodkacasino5.online
+vodkacasino508.com
 vodkacasino509.com
 vodkacasino514.com
 vodkacasino517.com
@@ -19666,6 +19679,7 @@ vodkacasino62334.ru
 vodkacasino626.com
 vodkacasino630.com
 vodkacasino645.lol
+vodkacasino650.com
 vodkacasino651.com
 vodkacasino654.click
 vodkacasino660.buzz
@@ -23037,6 +23051,7 @@ www.1win-gen47.cfd
 www.1win-gen89.sbs
 www.1win-gep.top
 www.1win-gep14.cfd
+www.1win-gepd.top
 www.1win-ges2.buzz
 www.1win-gfcr99.best
 www.1win-gfh.top
@@ -33670,6 +33685,7 @@ www.pincocasino028.buzz
 www.pincocasino028.com
 www.pincocasino029.com
 www.pincocasino03.top
+www.pincocasino031.com
 www.pincocasino0310.top
 www.pincocasino0312.top
 www.pincocasino034.com
@@ -33682,6 +33698,7 @@ www.pincocasino0412.top
 www.pincocasino042.com
 www.pincocasino043.buzz
 www.pincocasino043.com
+www.pincocasino045.com
 www.pincocasino046.com
 www.pincocasino051.buzz
 www.pincocasino055.com
@@ -33814,10 +33831,12 @@ www.pincocasino168.fun
 www.pincocasino169.com
 www.pincocasino169.fun
 www.pincocasino170.fun
+www.pincocasino171.com
 www.pincocasino171.fun
 www.pincocasino172.fun
 www.pincocasino173.fun
 www.pincocasino174.fun
+www.pincocasino175.com
 www.pincocasino175.fun
 www.pincocasino176.fun
 www.pincocasino177.fun
@@ -33927,6 +33946,7 @@ www.pincocasino240.com
 www.pincocasino240.fun
 www.pincocasino240.lol
 www.pincocasino241.fun
+www.pincocasino242.com
 www.pincocasino242.fun
 www.pincocasino243.fun
 www.pincocasino244.fun
@@ -34290,6 +34310,7 @@ www.pincocasino577.buzz
 www.pincocasino577.com
 www.pincocasino578.buzz
 www.pincocasino579.buzz
+www.pincocasino58.com
 www.pincocasino580.buzz
 www.pincocasino582.buzz
 www.pincocasino582.com
@@ -34562,6 +34583,7 @@ www.pincocasino913.com
 www.pincocasino914.com
 www.pincocasino922.com
 www.pincocasino924.com
+www.pincocasino925.com
 www.pincocasino926.top
 www.pincocasino927.com
 www.pincocasino929.com
@@ -37820,6 +37842,7 @@ www.vavadacasino244.com
 www.vavadacasino245.com
 www.vavadacasino250.com
 www.vavadacasino252.com
+www.vavadacasino255.com
 www.vavadacasino258.com
 www.vavadacasino259.com
 www.vavadacasino260.com
@@ -37844,6 +37867,7 @@ www.vavadacasino318.com
 www.vavadacasino319.com
 www.vavadacasino32.team
 www.vavadacasino320.com
+www.vavadacasino321.com
 www.vavadacasino323.com
 www.vavadacasino324.com
 www.vavadacasino33.com
@@ -38026,6 +38050,7 @@ www.vavadacasino696.top
 www.vavadacasino697.com
 www.vavadacasino6ie.click
 www.vavadacasino706.com
+www.vavadacasino707.com
 www.vavadacasino708.com
 www.vavadacasino709.com
 www.vavadacasino710.com
@@ -38116,6 +38141,7 @@ www.vavadacasino880.com
 www.vavadacasino882.com
 www.vavadacasino883.com
 www.vavadacasino884.buzz
+www.vavadacasino884.com
 www.vavadacasino892.com
 www.vavadacasino893.com
 www.vavadacasino895.com
@@ -39639,6 +39665,7 @@ www.vodkacasino4yy.buzz
 www.vodkacasino5.casino
 www.vodkacasino5.com
 www.vodkacasino5.online
+www.vodkacasino508.com
 www.vodkacasino509.com
 www.vodkacasino514.com
 www.vodkacasino517.com
@@ -39668,6 +39695,7 @@ www.vodkacasino62334.ru
 www.vodkacasino626.com
 www.vodkacasino630.com
 www.vodkacasino645.lol
+www.vodkacasino650.com
 www.vodkacasino651.com
 www.vodkacasino654.click
 www.vodkacasino660.buzz
