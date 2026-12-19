@@ -1,7 +1,7 @@
 # Club gambling blocklist - selected brands only
 # Scope: 817db9df104ef34c
-# Checked-UTC: 2026-12-18
-# Domains: 39688
+# Checked-UTC: 2026-12-19
+# Domains: 39702
 # Source: HaGeZi https://github.com/hagezi/dns-blocklists (filtered and extended)
 # License: GPL-3.0-only; full license text follows the domains
 001-win.casino
@@ -17744,6 +17744,7 @@ vavadacasino367k.buzz
 vavadacasino368.com
 vavadacasino371.com
 vavadacasino372.com
+vavadacasino373.com
 vavadacasino376.com
 vavadacasino377.com
 vavadacasino381.com
@@ -17890,6 +17891,7 @@ vavadacasino709.com
 vavadacasino710.com
 vavadacasino711.com
 vavadacasino714.com
+vavadacasino715.com
 vavadacasino716.com
 vavadacasino722.com
 vavadacasino725.com
@@ -17908,6 +17910,7 @@ vavadacasino755.com
 vavadacasino756.com
 vavadacasino757.online
 vavadacasino760.com
+vavadacasino764.com
 vavadacasino765.com
 vavadacasino766.com
 vavadacasino769.com
@@ -17952,6 +17955,7 @@ vavadacasino851.com
 vavadacasino858.com
 vavadacasino861.com
 vavadacasino862.com
+vavadacasino863.com
 vavadacasino864.com
 vavadacasino867.com
 vavadacasino869.com
@@ -18882,6 +18886,7 @@ vodka-casino348.fun
 vodka-casino3510.buzz
 vodka-casino3515.buzz
 vodka-casino3598.buzz
+vodka-casino36.com
 vodka-casino361.fun
 vodka-casino3613.buzz
 vodka-casino3626.buzz
@@ -19305,6 +19310,7 @@ vodkacasino060.com
 vodkacasino0611r.team
 vodkacasino0611r.top
 vodkacasino066.com
+vodkacasino068.com
 vodkacasino06k.click
 vodkacasino0729.top
 vodkacasino074.com
@@ -19463,6 +19469,7 @@ vodkacasino5.casino
 vodkacasino5.com
 vodkacasino5.online
 vodkacasino509.com
+vodkacasino514.com
 vodkacasino52.bet
 vodkacasino529.xyz
 vodkacasino5321.com
@@ -37542,6 +37549,7 @@ www.vavadacasino367k.buzz
 www.vavadacasino368.com
 www.vavadacasino371.com
 www.vavadacasino372.com
+www.vavadacasino373.com
 www.vavadacasino376.com
 www.vavadacasino377.com
 www.vavadacasino381.com
@@ -37688,6 +37696,7 @@ www.vavadacasino709.com
 www.vavadacasino710.com
 www.vavadacasino711.com
 www.vavadacasino714.com
+www.vavadacasino715.com
 www.vavadacasino716.com
 www.vavadacasino722.com
 www.vavadacasino725.com
@@ -37706,6 +37715,7 @@ www.vavadacasino755.com
 www.vavadacasino756.com
 www.vavadacasino757.online
 www.vavadacasino760.com
+www.vavadacasino764.com
 www.vavadacasino765.com
 www.vavadacasino766.com
 www.vavadacasino769.com
@@ -37750,6 +37760,7 @@ www.vavadacasino851.com
 www.vavadacasino858.com
 www.vavadacasino861.com
 www.vavadacasino862.com
+www.vavadacasino863.com
 www.vavadacasino864.com
 www.vavadacasino867.com
 www.vavadacasino869.com
@@ -38680,6 +38691,7 @@ www.vodka-casino348.fun
 www.vodka-casino3510.buzz
 www.vodka-casino3515.buzz
 www.vodka-casino3598.buzz
+www.vodka-casino36.com
 www.vodka-casino361.fun
 www.vodka-casino3613.buzz
 www.vodka-casino3626.buzz
@@ -39103,6 +39115,7 @@ www.vodkacasino060.com
 www.vodkacasino0611r.team
 www.vodkacasino0611r.top
 www.vodkacasino066.com
+www.vodkacasino068.com
 www.vodkacasino06k.click
 www.vodkacasino0729.top
 www.vodkacasino074.com
@@ -39261,6 +39274,7 @@ www.vodkacasino5.casino
 www.vodkacasino5.com
 www.vodkacasino5.online
 www.vodkacasino509.com
+www.vodkacasino514.com
 www.vodkacasino52.bet
 www.vodkacasino529.xyz
 www.vodkacasino5321.com
