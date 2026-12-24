@@ -1,7 +1,7 @@
 # Club gambling blocklist - selected brands only
 # Scope: 817db9df104ef34c
 # Checked-UTC: 2026-12-24
-# Domains: 41990
+# Domains: 42184
 # Source: HaGeZi https://github.com/hagezi/dns-blocklists (filtered and extended)
 # License: GPL-3.0-only; full license text follows the domains
 001-win.casino
@@ -12,6 +12,7 @@
 001win-pro.com
 001win14.com
 001win8.com
+01win55.casino
 01winshark1.com
 071win-vip.com
 1-kent.casino
@@ -96,6 +97,7 @@
 1-win-now.ru
 1-win-official-india.com
 1-win-oficial-brasil.com
+1-win-oficial.sbs
 1-win-online-india.com
 1-win-online.ru
 1-win-original.online
@@ -328,6 +330,7 @@
 1pinko-casino-9.top
 1stake.casino
 1vodka-bet.casino
+1vodka.casino
 1vodkabet.casino
 1vodkabets.com
 1win--casino.casino
@@ -609,6 +612,7 @@
 1win-454.top
 1win-456.bet
 1win-45fj.autos
+1win-462y.buzz
 1win-463.click
 1win-46bj9.sbs
 1win-46s5.top
@@ -627,6 +631,7 @@
 1win-4ke0l.top
 1win-4ke3x.cfd
 1win-4kiqy.sbs
+1win-4nt.top
 1win-4oo8.buzz
 1win-4pa0.casino
 1win-4qsnz9.top
@@ -658,10 +663,12 @@
 1win-57gk.cam
 1win-58u.cfd
 1win-591.ru
+1win-5943.top
 1win-5adf.cfd
 1win-5dnq.sbs
 1win-5er9v.cfd
 1win-5fel.online
+1win-5gc.sbs
 1win-5he4s.xyz
 1win-5igfa.sbs
 1win-5jk.top
@@ -710,6 +717,7 @@
 1win-6d7ja.buzz
 1win-6fcm4.sbs
 1win-6gcw.motorcycles
+1win-6gh.cfd
 1win-6gzun.cfd
 1win-6h41.mom
 1win-6haat.xyz
@@ -1352,6 +1360,7 @@
 1win-bet-india.ink
 1win-bet-india.plus
 1win-bet-login.click
+1win-bet-login.lol
 1win-bet-login.ru
 1win-bet-malaysia.com
 1win-bet-oficial-brasil.org
@@ -1388,6 +1397,7 @@
 1win-bet24-my.com
 1win-bet469.com
 1win-betbr.com
+1win-betbr.lat
 1win-betbr.net
 1win-betbrasil.com
 1win-betcasino.com
@@ -1443,6 +1453,7 @@
 1win-binar1.top
 1win-bingo2.top
 1win-bio1.top
+1win-biq7.buzz
 1win-bishkek.com
 1win-bitcoincasinobonus.pro
 1win-bitcoincasinos.club
@@ -1477,6 +1488,7 @@
 1win-bkq8.cfd
 1win-bkr94.site
 1win-bksports.com
+1win-bkzz81.top
 1win-bl4.xyz
 1win-bl8.xyz
 1win-bla.top
@@ -1489,6 +1501,7 @@
 1win-blx16.buzz
 1win-blz8.cfd
 1win-bm3b.top
+1win-bm3c.top
 1win-bm4.xyz
 1win-bm7.xyz
 1win-bm8.xyz
@@ -1702,6 +1715,7 @@
 1win-bukmeker-27.top
 1win-bukmeker-28.top
 1win-bukmeker-7.top
+1win-bukmeker-9.top
 1win-bukmeker-bonus.ru
 1win-bukmeker-official1.top
 1win-bukmeker.net
@@ -2085,6 +2099,7 @@
 1win-casino.run
 1win-casino.sk
 1win-casino.social
+1win-casino.us
 1win-casino.vip
 1win-casino.wiki
 1win-casino.world
@@ -2379,9 +2394,11 @@
 1win-ci.online
 1win-ci1o.cfd
 1win-ci5e.top
+1win-ci8.buzz
 1win-cik22.cam
 1win-cim14.sbs
 1win-cis-vip.top
+1win-civ.com
 1win-ciza.top
 1win-cja78.cfd
 1win-cjg36.buzz
@@ -2395,6 +2412,7 @@
 1win-ckcv.top
 1win-ckh56.sbs
 1win-cl-casino.com
+1win-cl-info.com
 1win-cl-oficial.app
 1win-cl-oficial.com
 1win-cl-oficial.lat
@@ -2534,6 +2552,7 @@
 1win-d97.buzz
 1win-d9e02.cfd
 1win-d9n7t.sbs
+1win-da.top
 1win-dac64.sbs
 1win-dacy.cfd
 1win-dae23.cfd
@@ -2585,6 +2604,7 @@
 1win-dgg66.cfd
 1win-dgg93.top
 1win-dgh399.top
+1win-dhvl.top
 1win-di00w.cfd
 1win-di3.top
 1win-dig27.buzz
@@ -3057,6 +3077,7 @@
 1win-ghr56.cfd
 1win-ght12.top
 1win-gi3st.buzz
+1win-gid77.fun
 1win-gie41.sbs
 1win-gif68.buzz
 1win-gii29.cam
@@ -3103,6 +3124,7 @@
 1win-go1r.top
 1win-go1w.top
 1win-go27.ru
+1win-go97.sbs
 1win-gold01.xyz
 1win-gos46.cfd
 1win-govno.buzz
@@ -3115,6 +3137,7 @@
 1win-gqk87.sbs
 1win-gr.net
 1win-gr9z2.buzz
+1win-grab.top
 1win-greece.one
 1win-group.info
 1win-grpy835.top
@@ -3130,6 +3153,7 @@
 1win-gub85.sbs
 1win-guide.sbs
 1win-guide.top
+1win-gul.sbs
 1win-guru.asia
 1win-guru.world
 1win-gva84.sbs
@@ -3163,6 +3187,7 @@
 1win-havi.top
 1win-hbd71.cam
 1win-hbo67.sbs
+1win-hbp61.cfd
 1win-hbr13.cfd
 1win-hc8di.fun
 1win-hcd69.sbs
@@ -3462,6 +3487,8 @@
 1win-ivf89.sbs
 1win-ivhw.cfd
 1win-ivkd76.best
+1win-ivl.sbs
+1win-ivoire.com
 1win-ivw79.cfd
 1win-ivxgu.cfd
 1win-iw5yv.top
@@ -3639,6 +3666,7 @@
 1win-k4cb.top
 1win-k4sp.casino
 1win-k4xu2.top
+1win-k556.buzz
 1win-k5jny.xyz
 1win-k5n8.sbs
 1win-k61lm.xyz
@@ -3785,6 +3813,7 @@
 1win-kt2.xyz
 1win-kt2qr.buzz
 1win-kt3.xyz
+1win-kt6.sbs
 1win-ktq12.cfd
 1win-ktxeh.top
 1win-kuc91.sbs
@@ -4505,6 +4534,7 @@
 1win-online-casino2.ru
 1win-online-ci.com
 1win-online-entrance.cfd
+1win-online-entrance.xyz
 1win-online-india.click
 1win-online-kazino.ru
 1win-online-md.com
@@ -5093,6 +5123,7 @@
 1win-rsd29.cam
 1win-rsh65.sbs
 1win-rsm87.sbs
+1win-rsvi.sbs
 1win-rti87.cam
 1win-rtk80.top
 1win-rtlr83.best
@@ -6244,6 +6275,7 @@
 1win-xuyv.cam
 1win-xva.top
 1win-xvr39.site
+1win-xvrx.sbs
 1win-xwe.top
 1win-xwh.top
 1win-xws25.sbs
@@ -6322,6 +6354,7 @@
 1win-yji28.top
 1win-yjx54.buzz
 1win-yka33.buzz
+1win-ykgl.cfd
 1win-ykk63.cam
 1win-ykor.buzz
 1win-ykr49.buzz
@@ -6432,6 +6465,7 @@
 1win-zerkalo.vip
 1win-zerkalo.website
 1win-zerkalo16.buzz
+1win-zerkalo2027.online
 1win-zerkalo360.ru
 1win-zerkalo4389.online
 1win-zerkalo5.xyz
@@ -7162,6 +7196,7 @@
 1wincasinozenithvale.asia
 1wincassino-fr.fr
 1wincassino-france.fr
+1wincassino.casino
 1wincassinos-fr.fr
 1wincassinos-france.fr
 1wincazino-slots.buzz
@@ -7207,6 +7242,7 @@
 1winjjb.casino
 1winjoy.ru
 1winjp-official.com
+1wink.casino
 1winkasino-at.com
 1winkasino-cz.com
 1winkasino-officialsite.pics
@@ -7550,6 +7586,8 @@
 31winzoria97.com
 361-win.com
 3661vodkacasino9.top
+371win.casino
+371winvn.casino
 381win-vip.com
 3casino-vavada1.top
 3casino-vavada2.top
@@ -8564,6 +8602,7 @@ dragonmoney-casino4.info
 dragonmoney-casino4.top
 dragonmoney-casino416.fun
 dragonmoney-casino44.ru
+dragonmoney-casino443.fun
 dragonmoney-casino492.fun
 dragonmoney-casino5.team
 dragonmoney-casino500.top
@@ -8596,6 +8635,7 @@ dragonmoney-casinosa.lol
 dragonmoney-casinosa19.fun
 dragonmoney-casinosm.casino
 dragonmoney-casinox.online
+dragonmoney-casinoz.online
 dragonmoney-jn54.casino
 dragonmoney-mirror.casino
 dragonmoney-new.casino
@@ -8658,6 +8698,7 @@ dragonmoney1g6.casino
 dragonmoney2026.casino
 dragonmoney2026y.casino
 dragonmoney2109.casino
+dragonmoney213casino.com
 dragonmoney23.casino
 dragonmoney237.casino
 dragonmoney23casino.buzz
@@ -9065,6 +9106,7 @@ dragonmoneyn.casino
 dragonmoneyn6z.casino
 dragonmoneynax.casino
 dragonmoneynns.casino
+dragonmoneynqa.casino
 dragonmoneyntw.casino
 dragonmoneynvg.casino
 dragonmoneynyk.casino
@@ -9074,6 +9116,7 @@ dragonmoneyoea.casino
 dragonmoneyof.casino
 dragonmoneyofficialcasinosite.ru
 dragonmoneyomv.casino
+dragonmoneyon.casino
 dragonmoneyopu.casino
 dragonmoneyovf.casino
 dragonmoneyoxp.casino
@@ -10180,6 +10223,7 @@ gamacasino-sxd.top
 gamacasino-sxn.top
 gamacasino-teq.top
 gamacasino-tex.top
+gamacasino-tggp.top
 gamacasino-tof.top
 gamacasino-top1.cc
 gamacasino-uae.top
@@ -10622,6 +10666,7 @@ jetton39.casino
 jetton3ch.casino
 jetton44.casino
 jetton46.casino
+jetton4ik.casino
 jetton57.casino
 jetton60.casino
 jetton6213.casino
@@ -10650,6 +10695,7 @@ jettonals.casino
 jettonaz.casino
 jettonb64.casino
 jettonbbc.casino
+jettonbet.casino
 jettonbkv.casino
 jettoncacasino.ca
 jettoncasin.casino
@@ -12191,6 +12237,7 @@ official-vavada-casino10.xyz
 official-vavadacasino.pl
 officialdragon-money.casino
 officialdragonmoney.casino
+officialvodka.casino
 offsite-1win289.ru
 oficia-1win-br.bet
 oficial-1win-bet.com
@@ -12303,6 +12350,7 @@ pinco-110.casino
 pinco-111-casino.com
 pinco-15.casino
 pinco-157.casino
+pinco-16.casino
 pinco-162.casino
 pinco-1811.casino
 pinco-208.casino
@@ -12352,6 +12400,9 @@ pinco-bet.casino
 pinco-bet.ink
 pinco-bet.site
 pinco-bet.xyz
+pinco-bet1509.top
+pinco-bet9292.buzz
+pinco-bet9295.top
 pinco-betkz.com
 pinco-betkz.net
 pinco-bets-az.com
@@ -12713,6 +12764,7 @@ pinco-casino-rpet7.top
 pinco-casino-ru-ru.com
 pinco-casino-ru.fun
 pinco-casino-rus.com
+pinco-casino-rus.org
 pinco-casino-russ.bar
 pinco-casino-russ.click
 pinco-casino-russ.digital
@@ -12934,6 +12986,7 @@ pinco-casino.capital
 pinco-casino.club
 pinco-casino.contractors
 pinco-casino.democrat
+pinco-casino.diy
 pinco-casino.finance
 pinco-casino.fly
 pinco-casino.help
@@ -13031,6 +13084,7 @@ pinco-casino121.lol
 pinco-casino123.fun
 pinco-casino123.top
 pinco-casino124.top
+pinco-casino1252.top
 pinco-casino13.fun
 pinco-casino131.online
 pinco-casino137.com
@@ -13068,6 +13122,7 @@ pinco-casino205.fun
 pinco-casino21.casino
 pinco-casino211.com
 pinco-casino211.top
+pinco-casino2178.top
 pinco-casino218.buzz
 pinco-casino22.top
 pinco-casino228.fun
@@ -13105,7 +13160,9 @@ pinco-casino436.fun
 pinco-casino440.fun
 pinco-casino442.cyou
 pinco-casino442.fun
+pinco-casino443.fun
 pinco-casino446.fun
+pinco-casino4470.buzz
 pinco-casino454.buzz
 pinco-casino478.fun
 pinco-casino494.fun
@@ -13188,6 +13245,7 @@ pinco-casino73.top
 pinco-casino732.fun
 pinco-casino733.buzz
 pinco-casino735.buzz
+pinco-casino7370.top
 pinco-casino7408.cfd
 pinco-casino744.buzz
 pinco-casino750.fun
@@ -13445,9 +13503,11 @@ pinco-casno.casino
 pinco-casy.casino
 pinco-cazin.casino
 pinco-cazino-slot.ru
+pinco-cazino.casino
 pinco-cazinoo.casino
 pinco-cazinowins2.top
 pinco-cisino.casino
+pinco-co.casino
 pinco-cosino.casino
 pinco-giriis-casino.ink
 pinco-giris-casinos.ink
@@ -13547,8 +13607,10 @@ pinco-v2.casino
 pinco-win-casino-kazakhstan.kz
 pinco-win2.com
 pinco-win24.top
+pinco-win333.casino
 pinco-win5.top
 pinco-win6.cfd
+pinco-win777.casino
 pinco-win842.fun
 pinco-winbonus-top.top
 pinco-winner-top.top
@@ -13741,8 +13803,10 @@ pincoacd.casino
 pincoakw.casino
 pincoalv.casino
 pincoaqb.casino
+pincoasin.casino
 pincoasino.casino
 pincoatn.casino
+pincoazino.casino
 pincobestcasino-movi.top
 pincobestcasino.ru
 pincobet-az.net
@@ -13789,9 +13853,12 @@ pincocasino-30.buzz
 pincocasino-3mfon.fun
 pincocasino-40m5w.fun
 pincocasino-4d4.fun
+pincocasino-543.buzz
 pincocasino-73fks.top
 pincocasino-77.buzz
+pincocasino-7796.top
 pincocasino-91.top
+pincocasino-9408.top
 pincocasino-99.buzz
 pincocasino-account.com
 pincocasino-app1.top
@@ -14149,6 +14216,7 @@ pincocasino170.fun
 pincocasino171.com
 pincocasino171.fun
 pincocasino172.fun
+pincocasino1720.top
 pincocasino173.com
 pincocasino173.fun
 pincocasino174.fun
@@ -14541,6 +14609,7 @@ pincocasino483.com
 pincocasino484.com
 pincocasino486.com
 pincocasino487.com
+pincocasino4903.top
 pincocasino491.com
 pincocasino492.com
 pincocasino494.com
@@ -14735,6 +14804,7 @@ pincocasino618.buzz
 pincocasino618.com
 pincocasino618.fun
 pincocasino619.buzz
+pincocasino6194.fun
 pincocasino620.buzz
 pincocasino621.buzz
 pincocasino622.buzz
@@ -14866,11 +14936,13 @@ pincocasino718.top
 pincocasino719.com
 pincocasino720.com
 pincocasino720.top
+pincocasino7203.top
 pincocasino722.com
 pincocasino723.com
 pincocasino724.com
 pincocasino726.com
 pincocasino727.fun
+pincocasino7273.buzz
 pincocasino728.com
 pincocasino729.com
 pincocasino730.com
@@ -14882,6 +14954,7 @@ pincocasino735.com
 pincocasino736.com
 pincocasino737.com
 pincocasino738.top
+pincocasino7382.fun
 pincocasino739.com
 pincocasino739.sbs
 pincocasino740.fun
@@ -14945,6 +15018,7 @@ pincocasino834.com
 pincocasino834.fun
 pincocasino838.com
 pincocasino839.com
+pincocasino8472.fun
 pincocasino848.com
 pincocasino850.com
 pincocasino851.com
@@ -15250,6 +15324,7 @@ pinconaw.casino
 pinconbw.casino
 pincondz.casino
 pinconhv.casino
+pinconix.casino
 pinconno.casino
 pinconrf.casino
 pinconsd.casino
@@ -15558,6 +15633,7 @@ pinko468.casino
 pinko469.casino
 pinko470.casino
 pinko472.casino
+pinko473.casino
 pinko605.casino
 pinko6213.casino
 pinko637.casino
@@ -15625,19 +15701,25 @@ pinkoff.casino
 pinkofficial77.casino
 pinkogame.casino
 pinkogamehubs.casino
+pinkojack.casino
 pinkok.casino
 pinkokazino.casino
 pinkoli.casino
 pinkon.casino
+pinkon777.casino
 pinkonlinecasino.net
+pinkonova.casino
 pinkoo.casino
 pinkopros.casino
 pinkoprowinner.casino
 pinkoprowins.casino
+pinkopwin.casino
 pinkor.casino
 pinkoroyal.casino
 pinkos.casino
 pinkoscasino.com
+pinkosi.casino
+pinkostar.casino
 pinkotopcasino.casino
 pinkov.casino
 pinkoy.casino
@@ -16064,6 +16146,7 @@ stake-decasino.com
 stake-engine-slots.com
 stake-es-casino.com
 stake-espana-casino.com
+stake-eu.casino
 stake-frcasino.com
 stake-frcasino.net
 stake-game-casino.click
@@ -16313,6 +16396,7 @@ stake247.xyz
 stake247365.com
 stake249.fun
 stake261.fun
+stake264.casino
 stake273.casino
 stake281.buzz
 stake284.casino
@@ -16739,6 +16823,7 @@ stake888.red
 stake888.si
 stake888.store
 stake888.tips
+stake8888.sbs
 stake88link.cfd
 stake88link.fun
 stake88menang.fun
@@ -17696,6 +17781,7 @@ vavada-casino43.fun
 vavada-casino43.pro
 vavada-casino43.top
 vavada-casino44.top
+vavada-casino443.fun
 vavada-casino45.top
 vavada-casino452.top
 vavada-casino469.fun
@@ -17852,6 +17938,7 @@ vavada-eu.buzz
 vavada-freebet.top
 vavada-game.casino
 vavada-gg54.com
+vavada-go.casino
 vavada-hr-casino.com
 vavada-hrcasino.com
 vavada-hrvatska-casino.com
@@ -18318,6 +18405,7 @@ vavadacasino050.com
 vavadacasino051.com
 vavadacasino055.com
 vavadacasino056.com
+vavadacasino058.com
 vavadacasino061.com
 vavadacasino063.com
 vavadacasino065.com
@@ -18585,6 +18673,7 @@ vavadacasino467.sbs
 vavadacasino470.com
 vavadacasino472.com
 vavadacasino474.com
+vavadacasino477.com
 vavadacasino478.com
 vavadacasino479.com
 vavadacasino48.sbs
@@ -18708,6 +18797,7 @@ vavadacasino612.com
 vavadacasino613.com
 vavadacasino618.com
 vavadacasino619.com
+vavadacasino6194.fun
 vavadacasino620.com
 vavadacasino621.com
 vavadacasino622.com
@@ -18836,6 +18926,7 @@ vavadacasino787.com
 vavadacasino788.com
 vavadacasino790.com
 vavadacasino792.com
+vavadacasino793.com
 vavadacasino794.com
 vavadacasino795.com
 vavadacasino797.com
@@ -18869,6 +18960,7 @@ vavadacasino842.com
 vavadacasino843.com
 vavadacasino844.com
 vavadacasino845.com
+vavadacasino8472.fun
 vavadacasino849.com
 vavadacasino851.com
 vavadacasino852.com
@@ -20614,7 +20706,10 @@ vodkacasino7.com
 vodkacasino7.site
 vodkacasino7.team
 vodkacasino7079.top
+vodkacasino7080.top
+vodkacasino7081.top
 vodkacasino71.fun
+vodkacasino71.live
 vodkacasino71.ru
 vodkacasino713.com
 vodkacasino727.com
@@ -20803,6 +20898,7 @@ vodkacasinomu7.top
 vodkacasinomv6.click
 vodkacasinonba.click
 vodkacasinondk.buzz
+vodkacasinonme.buzz
 vodkacasinonv2.click
 vodkacasinoo.com
 vodkacasinoo.online
@@ -20977,6 +21073,7 @@ we1win7.com
 we1win77.com
 we1win8.com
 we1win88.com
+we1winau-au.com
 we1winau.casino
 we1wincasino-au.com
 we1wincasino.com
@@ -21023,6 +21120,7 @@ www.001win-bet.com
 www.001win-pro.com
 www.001win14.com
 www.001win8.com
+www.01win55.casino
 www.01winshark1.com
 www.071win-vip.com
 www.1-kent.casino
@@ -21107,6 +21205,7 @@ www.1-win-ng.com
 www.1-win-now.ru
 www.1-win-official-india.com
 www.1-win-oficial-brasil.com
+www.1-win-oficial.sbs
 www.1-win-online-india.com
 www.1-win-online.ru
 www.1-win-original.online
@@ -21339,6 +21438,7 @@ www.1pinko-casino-8.top
 www.1pinko-casino-9.top
 www.1stake.casino
 www.1vodka-bet.casino
+www.1vodka.casino
 www.1vodkabet.casino
 www.1vodkabets.com
 www.1win--casino.casino
@@ -21620,6 +21720,7 @@ www.1win-44l.top
 www.1win-454.top
 www.1win-456.bet
 www.1win-45fj.autos
+www.1win-462y.buzz
 www.1win-463.click
 www.1win-46bj9.sbs
 www.1win-46s5.top
@@ -21638,6 +21739,7 @@ www.1win-4h8vz.click
 www.1win-4ke0l.top
 www.1win-4ke3x.cfd
 www.1win-4kiqy.sbs
+www.1win-4nt.top
 www.1win-4oo8.buzz
 www.1win-4pa0.casino
 www.1win-4qsnz9.top
@@ -21669,10 +21771,12 @@ www.1win-574.ru
 www.1win-57gk.cam
 www.1win-58u.cfd
 www.1win-591.ru
+www.1win-5943.top
 www.1win-5adf.cfd
 www.1win-5dnq.sbs
 www.1win-5er9v.cfd
 www.1win-5fel.online
+www.1win-5gc.sbs
 www.1win-5he4s.xyz
 www.1win-5igfa.sbs
 www.1win-5jk.top
@@ -21721,6 +21825,7 @@ www.1win-6d5v7.sbs
 www.1win-6d7ja.buzz
 www.1win-6fcm4.sbs
 www.1win-6gcw.motorcycles
+www.1win-6gh.cfd
 www.1win-6gzun.cfd
 www.1win-6h41.mom
 www.1win-6haat.xyz
@@ -22362,6 +22467,7 @@ www.1win-bet-india.club
 www.1win-bet-india.ink
 www.1win-bet-india.plus
 www.1win-bet-login.click
+www.1win-bet-login.lol
 www.1win-bet-login.ru
 www.1win-bet-malaysia.com
 www.1win-bet-oficial-brasil.org
@@ -22398,6 +22504,7 @@ www.1win-bet24-id.com
 www.1win-bet24-my.com
 www.1win-bet469.com
 www.1win-betbr.com
+www.1win-betbr.lat
 www.1win-betbr.net
 www.1win-betbrasil.com
 www.1win-betcasino.com
@@ -22453,6 +22560,7 @@ www.1win-big.top
 www.1win-binar1.top
 www.1win-bingo2.top
 www.1win-bio1.top
+www.1win-biq7.buzz
 www.1win-bishkek.com
 www.1win-bitcoincasinobonus.pro
 www.1win-bitcoincasinos.club
@@ -22487,6 +22595,7 @@ www.1win-bko58.sbs
 www.1win-bkq8.cfd
 www.1win-bkr94.site
 www.1win-bksports.com
+www.1win-bkzz81.top
 www.1win-bl4.xyz
 www.1win-bl8.xyz
 www.1win-bla.top
@@ -22499,6 +22608,7 @@ www.1win-bll2.top
 www.1win-blx16.buzz
 www.1win-blz8.cfd
 www.1win-bm3b.top
+www.1win-bm3c.top
 www.1win-bm4.xyz
 www.1win-bm7.xyz
 www.1win-bm8.xyz
@@ -22712,6 +22822,7 @@ www.1win-bukmeker-26.top
 www.1win-bukmeker-27.top
 www.1win-bukmeker-28.top
 www.1win-bukmeker-7.top
+www.1win-bukmeker-9.top
 www.1win-bukmeker-bonus.ru
 www.1win-bukmeker-official1.top
 www.1win-bukmeker.net
@@ -23095,6 +23206,7 @@ www.1win-casino.ru
 www.1win-casino.run
 www.1win-casino.sk
 www.1win-casino.social
+www.1win-casino.us
 www.1win-casino.vip
 www.1win-casino.wiki
 www.1win-casino.world
@@ -23389,9 +23501,11 @@ www.1win-ci.africa
 www.1win-ci.online
 www.1win-ci1o.cfd
 www.1win-ci5e.top
+www.1win-ci8.buzz
 www.1win-cik22.cam
 www.1win-cim14.sbs
 www.1win-cis-vip.top
+www.1win-civ.com
 www.1win-ciza.top
 www.1win-cja78.cfd
 www.1win-cjg36.buzz
@@ -23405,6 +23519,7 @@ www.1win-cjy43.fun
 www.1win-ckcv.top
 www.1win-ckh56.sbs
 www.1win-cl-casino.com
+www.1win-cl-info.com
 www.1win-cl-oficial.app
 www.1win-cl-oficial.com
 www.1win-cl-oficial.lat
@@ -23544,6 +23659,7 @@ www.1win-d91w.cfd
 www.1win-d97.buzz
 www.1win-d9e02.cfd
 www.1win-d9n7t.sbs
+www.1win-da.top
 www.1win-dac64.sbs
 www.1win-dacy.cfd
 www.1win-dae23.cfd
@@ -23595,6 +23711,7 @@ www.1win-dgb38.cam
 www.1win-dgg66.cfd
 www.1win-dgg93.top
 www.1win-dgh399.top
+www.1win-dhvl.top
 www.1win-di00w.cfd
 www.1win-di3.top
 www.1win-dig27.buzz
@@ -24067,6 +24184,7 @@ www.1win-ghe98.cfd
 www.1win-ghr56.cfd
 www.1win-ght12.top
 www.1win-gi3st.buzz
+www.1win-gid77.fun
 www.1win-gie41.sbs
 www.1win-gif68.buzz
 www.1win-gii29.cam
@@ -24113,6 +24231,7 @@ www.1win-go1q.top
 www.1win-go1r.top
 www.1win-go1w.top
 www.1win-go27.ru
+www.1win-go97.sbs
 www.1win-gold01.xyz
 www.1win-gos46.cfd
 www.1win-govno.buzz
@@ -24125,6 +24244,7 @@ www.1win-gqi91.sbs
 www.1win-gqk87.sbs
 www.1win-gr.net
 www.1win-gr9z2.buzz
+www.1win-grab.top
 www.1win-greece.one
 www.1win-group.info
 www.1win-grpy835.top
@@ -24140,6 +24260,7 @@ www.1win-guatemala-oficial.org
 www.1win-gub85.sbs
 www.1win-guide.sbs
 www.1win-guide.top
+www.1win-gul.sbs
 www.1win-guru.asia
 www.1win-guru.world
 www.1win-gva84.sbs
@@ -24173,6 +24294,7 @@ www.1win-hao69.sbs
 www.1win-havi.top
 www.1win-hbd71.cam
 www.1win-hbo67.sbs
+www.1win-hbp61.cfd
 www.1win-hbr13.cfd
 www.1win-hc8di.fun
 www.1win-hcd69.sbs
@@ -24472,6 +24594,8 @@ www.1win-ive56.cam
 www.1win-ivf89.sbs
 www.1win-ivhw.cfd
 www.1win-ivkd76.best
+www.1win-ivl.sbs
+www.1win-ivoire.com
 www.1win-ivw79.cfd
 www.1win-ivxgu.cfd
 www.1win-iw5yv.top
@@ -24649,6 +24773,7 @@ www.1win-k49x1.top
 www.1win-k4cb.top
 www.1win-k4sp.casino
 www.1win-k4xu2.top
+www.1win-k556.buzz
 www.1win-k5jny.xyz
 www.1win-k5n8.sbs
 www.1win-k61lm.xyz
@@ -24795,6 +24920,7 @@ www.1win-ksu71.sbs
 www.1win-kt2.xyz
 www.1win-kt2qr.buzz
 www.1win-kt3.xyz
+www.1win-kt6.sbs
 www.1win-ktq12.cfd
 www.1win-ktxeh.top
 www.1win-kuc91.sbs
@@ -25515,6 +25641,7 @@ www.1win-online-casino.space
 www.1win-online-casino2.ru
 www.1win-online-ci.com
 www.1win-online-entrance.cfd
+www.1win-online-entrance.xyz
 www.1win-online-india.click
 www.1win-online-kazino.ru
 www.1win-online-md.com
@@ -26103,6 +26230,7 @@ www.1win-rsc56.sbs
 www.1win-rsd29.cam
 www.1win-rsh65.sbs
 www.1win-rsm87.sbs
+www.1win-rsvi.sbs
 www.1win-rti87.cam
 www.1win-rtk80.top
 www.1win-rtlr83.best
@@ -27254,6 +27382,7 @@ www.1win-xukna.fun
 www.1win-xuyv.cam
 www.1win-xva.top
 www.1win-xvr39.site
+www.1win-xvrx.sbs
 www.1win-xwe.top
 www.1win-xwh.top
 www.1win-xws25.sbs
@@ -27332,6 +27461,7 @@ www.1win-yit.sbs
 www.1win-yji28.top
 www.1win-yjx54.buzz
 www.1win-yka33.buzz
+www.1win-ykgl.cfd
 www.1win-ykk63.cam
 www.1win-ykor.buzz
 www.1win-ykr49.buzz
@@ -27442,6 +27572,7 @@ www.1win-zerkalo.site
 www.1win-zerkalo.vip
 www.1win-zerkalo.website
 www.1win-zerkalo16.buzz
+www.1win-zerkalo2027.online
 www.1win-zerkalo360.ru
 www.1win-zerkalo4389.online
 www.1win-zerkalo5.xyz
@@ -28172,6 +28303,7 @@ www.1wincasinoz1.buzz
 www.1wincasinozenithvale.asia
 www.1wincassino-fr.fr
 www.1wincassino-france.fr
+www.1wincassino.casino
 www.1wincassinos-fr.fr
 www.1wincassinos-france.fr
 www.1wincazino-slots.buzz
@@ -28217,6 +28349,7 @@ www.1winjgp.casino
 www.1winjjb.casino
 www.1winjoy.ru
 www.1winjp-official.com
+www.1wink.casino
 www.1winkasino-at.com
 www.1winkasino-cz.com
 www.1winkasino-officialsite.pics
@@ -28560,6 +28693,8 @@ www.31win.casino
 www.31winzoria97.com
 www.361-win.com
 www.3661vodkacasino9.top
+www.371win.casino
+www.371winvn.casino
 www.381win-vip.com
 www.3casino-vavada1.top
 www.3casino-vavada2.top
@@ -29529,6 +29664,7 @@ www.dragonmoney-casino4.info
 www.dragonmoney-casino4.top
 www.dragonmoney-casino416.fun
 www.dragonmoney-casino44.ru
+www.dragonmoney-casino443.fun
 www.dragonmoney-casino492.fun
 www.dragonmoney-casino5.team
 www.dragonmoney-casino500.top
@@ -29561,6 +29697,7 @@ www.dragonmoney-casinosa.lol
 www.dragonmoney-casinosa19.fun
 www.dragonmoney-casinosm.casino
 www.dragonmoney-casinox.online
+www.dragonmoney-casinoz.online
 www.dragonmoney-jn54.casino
 www.dragonmoney-mirror.casino
 www.dragonmoney-new.casino
@@ -29622,6 +29759,7 @@ www.dragonmoney1g6.casino
 www.dragonmoney2026.casino
 www.dragonmoney2026y.casino
 www.dragonmoney2109.casino
+www.dragonmoney213casino.com
 www.dragonmoney23.casino
 www.dragonmoney237.casino
 www.dragonmoney23casino.buzz
@@ -30029,6 +30167,7 @@ www.dragonmoneyn.casino
 www.dragonmoneyn6z.casino
 www.dragonmoneynax.casino
 www.dragonmoneynns.casino
+www.dragonmoneynqa.casino
 www.dragonmoneyntw.casino
 www.dragonmoneynvg.casino
 www.dragonmoneynyk.casino
@@ -30038,6 +30177,7 @@ www.dragonmoneyoea.casino
 www.dragonmoneyof.casino
 www.dragonmoneyofficialcasinosite.ru
 www.dragonmoneyomv.casino
+www.dragonmoneyon.casino
 www.dragonmoneyopu.casino
 www.dragonmoneyovf.casino
 www.dragonmoneyoxp.casino
@@ -31143,6 +31283,7 @@ www.gamacasino-sxd.top
 www.gamacasino-sxn.top
 www.gamacasino-teq.top
 www.gamacasino-tex.top
+www.gamacasino-tggp.top
 www.gamacasino-tof.top
 www.gamacasino-top1.cc
 www.gamacasino-uae.top
@@ -31585,6 +31726,7 @@ www.jetton39.casino
 www.jetton3ch.casino
 www.jetton44.casino
 www.jetton46.casino
+www.jetton4ik.casino
 www.jetton57.casino
 www.jetton60.casino
 www.jetton6213.casino
@@ -31613,6 +31755,7 @@ www.jettonals.casino
 www.jettonaz.casino
 www.jettonb64.casino
 www.jettonbbc.casino
+www.jettonbet.casino
 www.jettonbkv.casino
 www.jettoncacasino.ca
 www.jettoncasin.casino
@@ -33154,6 +33297,7 @@ www.official-vavada-casino10.xyz
 www.official-vavadacasino.pl
 www.officialdragon-money.casino
 www.officialdragonmoney.casino
+www.officialvodka.casino
 www.offsite-1win289.ru
 www.oficia-1win-br.bet
 www.oficial-1win-bet.com
@@ -33259,6 +33403,7 @@ www.pinco-110.casino
 www.pinco-111-casino.com
 www.pinco-15.casino
 www.pinco-157.casino
+www.pinco-16.casino
 www.pinco-162.casino
 www.pinco-1811.casino
 www.pinco-208.casino
@@ -33308,6 +33453,9 @@ www.pinco-bet.casino
 www.pinco-bet.ink
 www.pinco-bet.site
 www.pinco-bet.xyz
+www.pinco-bet1509.top
+www.pinco-bet9292.buzz
+www.pinco-bet9295.top
 www.pinco-betkz.com
 www.pinco-betkz.net
 www.pinco-bets-az.com
@@ -33669,6 +33817,7 @@ www.pinco-casino-rpet7.top
 www.pinco-casino-ru-ru.com
 www.pinco-casino-ru.fun
 www.pinco-casino-rus.com
+www.pinco-casino-rus.org
 www.pinco-casino-russ.bar
 www.pinco-casino-russ.click
 www.pinco-casino-russ.digital
@@ -33890,6 +34039,7 @@ www.pinco-casino.capital
 www.pinco-casino.club
 www.pinco-casino.contractors
 www.pinco-casino.democrat
+www.pinco-casino.diy
 www.pinco-casino.finance
 www.pinco-casino.fly
 www.pinco-casino.help
@@ -33987,6 +34137,7 @@ www.pinco-casino121.lol
 www.pinco-casino123.fun
 www.pinco-casino123.top
 www.pinco-casino124.top
+www.pinco-casino1252.top
 www.pinco-casino13.fun
 www.pinco-casino131.online
 www.pinco-casino137.com
@@ -34024,6 +34175,7 @@ www.pinco-casino205.fun
 www.pinco-casino21.casino
 www.pinco-casino211.com
 www.pinco-casino211.top
+www.pinco-casino2178.top
 www.pinco-casino218.buzz
 www.pinco-casino22.top
 www.pinco-casino228.fun
@@ -34061,7 +34213,9 @@ www.pinco-casino436.fun
 www.pinco-casino440.fun
 www.pinco-casino442.cyou
 www.pinco-casino442.fun
+www.pinco-casino443.fun
 www.pinco-casino446.fun
+www.pinco-casino4470.buzz
 www.pinco-casino454.buzz
 www.pinco-casino478.fun
 www.pinco-casino494.fun
@@ -34144,6 +34298,7 @@ www.pinco-casino73.top
 www.pinco-casino732.fun
 www.pinco-casino733.buzz
 www.pinco-casino735.buzz
+www.pinco-casino7370.top
 www.pinco-casino7408.cfd
 www.pinco-casino744.buzz
 www.pinco-casino750.fun
@@ -34401,9 +34556,11 @@ www.pinco-casno.casino
 www.pinco-casy.casino
 www.pinco-cazin.casino
 www.pinco-cazino-slot.ru
+www.pinco-cazino.casino
 www.pinco-cazinoo.casino
 www.pinco-cazinowins2.top
 www.pinco-cisino.casino
+www.pinco-co.casino
 www.pinco-cosino.casino
 www.pinco-giriis-casino.ink
 www.pinco-giris-casinos.ink
@@ -34503,8 +34660,10 @@ www.pinco-v2.casino
 www.pinco-win-casino-kazakhstan.kz
 www.pinco-win2.com
 www.pinco-win24.top
+www.pinco-win333.casino
 www.pinco-win5.top
 www.pinco-win6.cfd
+www.pinco-win777.casino
 www.pinco-win842.fun
 www.pinco-winbonus-top.top
 www.pinco-winner-top.top
@@ -34697,8 +34856,10 @@ www.pincoacd.casino
 www.pincoakw.casino
 www.pincoalv.casino
 www.pincoaqb.casino
+www.pincoasin.casino
 www.pincoasino.casino
 www.pincoatn.casino
+www.pincoazino.casino
 www.pincobestcasino-movi.top
 www.pincobestcasino.ru
 www.pincobet-az.net
@@ -34745,9 +34906,12 @@ www.pincocasino-30.buzz
 www.pincocasino-3mfon.fun
 www.pincocasino-40m5w.fun
 www.pincocasino-4d4.fun
+www.pincocasino-543.buzz
 www.pincocasino-73fks.top
 www.pincocasino-77.buzz
+www.pincocasino-7796.top
 www.pincocasino-91.top
+www.pincocasino-9408.top
 www.pincocasino-99.buzz
 www.pincocasino-account.com
 www.pincocasino-app1.top
@@ -35105,6 +35269,7 @@ www.pincocasino170.fun
 www.pincocasino171.com
 www.pincocasino171.fun
 www.pincocasino172.fun
+www.pincocasino1720.top
 www.pincocasino173.com
 www.pincocasino173.fun
 www.pincocasino174.fun
@@ -35497,6 +35662,7 @@ www.pincocasino483.com
 www.pincocasino484.com
 www.pincocasino486.com
 www.pincocasino487.com
+www.pincocasino4903.top
 www.pincocasino491.com
 www.pincocasino492.com
 www.pincocasino494.com
@@ -35691,6 +35857,7 @@ www.pincocasino618.buzz
 www.pincocasino618.com
 www.pincocasino618.fun
 www.pincocasino619.buzz
+www.pincocasino6194.fun
 www.pincocasino620.buzz
 www.pincocasino621.buzz
 www.pincocasino622.buzz
@@ -35822,11 +35989,13 @@ www.pincocasino718.top
 www.pincocasino719.com
 www.pincocasino720.com
 www.pincocasino720.top
+www.pincocasino7203.top
 www.pincocasino722.com
 www.pincocasino723.com
 www.pincocasino724.com
 www.pincocasino726.com
 www.pincocasino727.fun
+www.pincocasino7273.buzz
 www.pincocasino728.com
 www.pincocasino729.com
 www.pincocasino730.com
@@ -35838,6 +36007,7 @@ www.pincocasino735.com
 www.pincocasino736.com
 www.pincocasino737.com
 www.pincocasino738.top
+www.pincocasino7382.fun
 www.pincocasino739.com
 www.pincocasino739.sbs
 www.pincocasino740.fun
@@ -35901,6 +36071,7 @@ www.pincocasino834.com
 www.pincocasino834.fun
 www.pincocasino838.com
 www.pincocasino839.com
+www.pincocasino8472.fun
 www.pincocasino848.com
 www.pincocasino850.com
 www.pincocasino851.com
@@ -36206,6 +36377,7 @@ www.pinconaw.casino
 www.pinconbw.casino
 www.pincondz.casino
 www.pinconhv.casino
+www.pinconix.casino
 www.pinconno.casino
 www.pinconrf.casino
 www.pinconsd.casino
@@ -36514,6 +36686,7 @@ www.pinko468.casino
 www.pinko469.casino
 www.pinko470.casino
 www.pinko472.casino
+www.pinko473.casino
 www.pinko605.casino
 www.pinko6213.casino
 www.pinko637.casino
@@ -36581,19 +36754,25 @@ www.pinkoff.casino
 www.pinkofficial77.casino
 www.pinkogame.casino
 www.pinkogamehubs.casino
+www.pinkojack.casino
 www.pinkok.casino
 www.pinkokazino.casino
 www.pinkoli.casino
 www.pinkon.casino
+www.pinkon777.casino
 www.pinkonlinecasino.net
+www.pinkonova.casino
 www.pinkoo.casino
 www.pinkopros.casino
 www.pinkoprowinner.casino
 www.pinkoprowins.casino
+www.pinkopwin.casino
 www.pinkor.casino
 www.pinkoroyal.casino
 www.pinkos.casino
 www.pinkoscasino.com
+www.pinkosi.casino
+www.pinkostar.casino
 www.pinkotopcasino.casino
 www.pinkov.casino
 www.pinkoy.casino
@@ -37015,6 +37194,7 @@ www.stake-decasino.com
 www.stake-engine-slots.com
 www.stake-es-casino.com
 www.stake-espana-casino.com
+www.stake-eu.casino
 www.stake-frcasino.com
 www.stake-frcasino.net
 www.stake-game-casino.click
@@ -37264,6 +37444,7 @@ www.stake247.xyz
 www.stake247365.com
 www.stake249.fun
 www.stake261.fun
+www.stake264.casino
 www.stake273.casino
 www.stake281.buzz
 www.stake284.casino
@@ -37690,6 +37871,7 @@ www.stake888.red
 www.stake888.si
 www.stake888.store
 www.stake888.tips
+www.stake8888.sbs
 www.stake88link.cfd
 www.stake88link.fun
 www.stake88menang.fun
@@ -38645,6 +38827,7 @@ www.vavada-casino43.fun
 www.vavada-casino43.pro
 www.vavada-casino43.top
 www.vavada-casino44.top
+www.vavada-casino443.fun
 www.vavada-casino45.top
 www.vavada-casino452.top
 www.vavada-casino469.fun
@@ -38801,6 +38984,7 @@ www.vavada-eu.buzz
 www.vavada-freebet.top
 www.vavada-game.casino
 www.vavada-gg54.com
+www.vavada-go.casino
 www.vavada-hr-casino.com
 www.vavada-hrcasino.com
 www.vavada-hrvatska-casino.com
@@ -39267,6 +39451,7 @@ www.vavadacasino050.com
 www.vavadacasino051.com
 www.vavadacasino055.com
 www.vavadacasino056.com
+www.vavadacasino058.com
 www.vavadacasino061.com
 www.vavadacasino063.com
 www.vavadacasino065.com
@@ -39534,6 +39719,7 @@ www.vavadacasino467.sbs
 www.vavadacasino470.com
 www.vavadacasino472.com
 www.vavadacasino474.com
+www.vavadacasino477.com
 www.vavadacasino478.com
 www.vavadacasino479.com
 www.vavadacasino48.sbs
@@ -39657,6 +39843,7 @@ www.vavadacasino612.com
 www.vavadacasino613.com
 www.vavadacasino618.com
 www.vavadacasino619.com
+www.vavadacasino6194.fun
 www.vavadacasino620.com
 www.vavadacasino621.com
 www.vavadacasino622.com
@@ -39785,6 +39972,7 @@ www.vavadacasino787.com
 www.vavadacasino788.com
 www.vavadacasino790.com
 www.vavadacasino792.com
+www.vavadacasino793.com
 www.vavadacasino794.com
 www.vavadacasino795.com
 www.vavadacasino797.com
@@ -39818,6 +40006,7 @@ www.vavadacasino842.com
 www.vavadacasino843.com
 www.vavadacasino844.com
 www.vavadacasino845.com
+www.vavadacasino8472.fun
 www.vavadacasino849.com
 www.vavadacasino851.com
 www.vavadacasino852.com
@@ -41563,7 +41752,10 @@ www.vodkacasino7.com
 www.vodkacasino7.site
 www.vodkacasino7.team
 www.vodkacasino7079.top
+www.vodkacasino7080.top
+www.vodkacasino7081.top
 www.vodkacasino71.fun
+www.vodkacasino71.live
 www.vodkacasino71.ru
 www.vodkacasino713.com
 www.vodkacasino727.com
@@ -41752,6 +41944,7 @@ www.vodkacasinomu7.top
 www.vodkacasinomv6.click
 www.vodkacasinonba.click
 www.vodkacasinondk.buzz
+www.vodkacasinonme.buzz
 www.vodkacasinonv2.click
 www.vodkacasinoo.com
 www.vodkacasinoo.online
@@ -41926,6 +42119,7 @@ www.we1win7.com
 www.we1win77.com
 www.we1win8.com
 www.we1win88.com
+www.we1winau-au.com
 www.we1winau.casino
 www.we1wincasino-au.com
 www.we1wincasino.com
