@@ -1,7 +1,7 @@
 # Club gambling blocklist - selected brands only
 # Scope: 817db9df104ef34c
 # Checked-UTC: 2026-12-24
-# Domains: 42184
+# Domains: 42192
 # Source: HaGeZi https://github.com/hagezi/dns-blocklists (filtered and extended)
 # License: GPL-3.0-only; full license text follows the domains
 001-win.casino
@@ -7455,6 +7455,7 @@
 1wins-tz.com
 1wins-tz.net
 1wins-tz.org
+1wins-uganda.com
 1wins-ve-official.com
 1wins-ve.com
 1wins-venezuela-casino.com
@@ -8287,6 +8288,7 @@ casinovodkabet.cc
 casinovodkacasino.casino
 casinovodkacasino.com
 casinoz-gama.xyz
+casinoz-pinco.xyz
 casinoz-vavada.xyz
 casinoz1-win.icu
 cassino-brasil-1win.com
@@ -19458,6 +19460,7 @@ vodka-bet-555.ru
 vodka-bet-casino-0uxp2.top
 vodka-bet-casino-0zap6.top
 vodka-bet-casino-e1.top
+vodka-bet-casino-frkp.top
 vodka-bet-casino-gazk.top
 vodka-bet-casino-nvtk.top
 vodka-bet-casino.bet
@@ -21059,6 +21062,7 @@ we1win-jit.asia
 we1win-jit.com
 we1win-khelo.com
 we1win.com
+we1win.poker
 we1win1.com
 we1win10.com
 we1win11.com
@@ -28562,6 +28566,7 @@ www.1wins-togo.org
 www.1wins-tz.com
 www.1wins-tz.net
 www.1wins-tz.org
+www.1wins-uganda.com
 www.1wins-ve-official.com
 www.1wins-ve.com
 www.1wins-venezuela-casino.com
@@ -29391,6 +29396,7 @@ www.casinovodkabet.cc
 www.casinovodkacasino.casino
 www.casinovodkacasino.com
 www.casinoz-gama.xyz
+www.casinoz-pinco.xyz
 www.casinoz-vavada.xyz
 www.casinoz1-win.icu
 www.cassino-brasil-1win.com
@@ -40504,6 +40510,7 @@ www.vodka-bet-555.ru
 www.vodka-bet-casino-0uxp2.top
 www.vodka-bet-casino-0zap6.top
 www.vodka-bet-casino-e1.top
+www.vodka-bet-casino-frkp.top
 www.vodka-bet-casino-gazk.top
 www.vodka-bet-casino-nvtk.top
 www.vodka-bet-casino.bet
@@ -42105,6 +42112,7 @@ www.we1win-jit.asia
 www.we1win-jit.com
 www.we1win-khelo.com
 www.we1win.com
+www.we1win.poker
 www.we1win1.com
 www.we1win10.com
 www.we1win11.com
