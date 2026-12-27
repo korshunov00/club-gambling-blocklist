@@ -1,7 +1,7 @@
 # Club gambling blocklist - selected brands only
 # Scope: 817db9df104ef34c
 # Checked-UTC: 2026-12-27
-# Domains: 43668
+# Domains: 43672
 # Source: HaGeZi https://github.com/hagezi/dns-blocklists (filtered and extended)
 # License: GPL-3.0-only; full license text follows the domains
 001-win.casino
@@ -9959,6 +9959,7 @@ gama-casino-lve.top
 gama-casino-lvm.top
 gama-casino-lvq.top
 gama-casino-lvw.top
+gama-casino-lxb.buzz
 gama-casino-lye.buzz
 gama-casino-m04i.top
 gama-casino-mania.ru
@@ -13784,6 +13785,7 @@ pinco-resmi-casino.com
 pinco-resmi-casino.ink
 pinco-ru-slots.vip
 pinco-rub-casino.buzz
+pinco-rus.casino
 pinco-s5.casino
 pinco-sacasino.fun
 pinco-slot-888.ru
@@ -31761,6 +31763,7 @@ www.gama-casino-lve.top
 www.gama-casino-lvm.top
 www.gama-casino-lvq.top
 www.gama-casino-lvw.top
+www.gama-casino-lxb.buzz
 www.gama-casino-lye.buzz
 www.gama-casino-m04i.top
 www.gama-casino-mania.ru
@@ -35579,6 +35582,7 @@ www.pinco-resmi-casino.com
 www.pinco-resmi-casino.ink
 www.pinco-ru-slots.vip
 www.pinco-rub-casino.buzz
+www.pinco-rus.casino
 www.pinco-s5.casino
 www.pinco-sacasino.fun
 www.pinco-slot-888.ru
