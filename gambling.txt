@@ -1,7 +1,7 @@
 # Club gambling blocklist - selected brands only
 # Scope: 817db9df104ef34c
-# Checked-UTC: 2026-12-30
-# Domains: 46122
+# Checked-UTC: 2026-12-31
+# Domains: 46128
 # Source: HaGeZi https://github.com/hagezi/dns-blocklists (filtered and extended)
 # License: GPL-3.0-only; full license text follows the domains
 001-win.casino
@@ -7842,6 +7842,7 @@
 1wincasinomx.top
 1wincasinomy.com
 1wincasinomy.top
+1wincasinonem.top
 1wincasinonetherlands.com
 1wincasinonl.com
 1wincasinonme.top
@@ -8253,6 +8254,7 @@
 1wintop1casino.top
 1wintopcasino.com
 1wintopcasino.live
+1wintopcasino.top
 1wintr-win.com
 1wintracker-bg.org
 1wintracker-id.org
@@ -10746,6 +10748,7 @@ gama-casino-t6xy.top
 gama-casino-t81p.top
 gama-casino-team.ru
 gama-casino-tok.buzz
+gama-casino-top.site
 gama-casino-topplay.ru
 gama-casino-toq.top
 gama-casino-tornado.ru
@@ -30918,6 +30921,7 @@ www.1wincasinomoonridge.asia
 www.1wincasinomx.top
 www.1wincasinomy.com
 www.1wincasinomy.top
+www.1wincasinonem.top
 www.1wincasinonetherlands.com
 www.1wincasinonl.com
 www.1wincasinonme.top
@@ -31329,6 +31333,7 @@ www.1wintop-tr.com
 www.1wintop1casino.top
 www.1wintopcasino.com
 www.1wintopcasino.live
+www.1wintopcasino.top
 www.1wintr-win.com
 www.1wintracker-bg.org
 www.1wintracker-id.org
@@ -33775,6 +33780,7 @@ www.gama-casino-t6xy.top
 www.gama-casino-t81p.top
 www.gama-casino-team.ru
 www.gama-casino-tok.buzz
+www.gama-casino-top.site
 www.gama-casino-topplay.ru
 www.gama-casino-toq.top
 www.gama-casino-tornado.ru
